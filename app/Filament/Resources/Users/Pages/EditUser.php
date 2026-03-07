@@ -14,9 +14,6 @@ class EditUser extends EditRecord
     protected function getHeaderActions(): array
     {
         return [
-            Action::make('test')
-                ->arguments(['user' => $this->record])
-                ->disabled(fn ($arguments) => var_dump(get_class($arguments['user']))),
             DeleteAction::make(),
         ];
     }
